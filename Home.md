@@ -1,0 +1,7 @@
+Welcome to the Mohammed- wiki!
+Mohammed Abdurehman born in Dire Dawa rural Harla Kebele in 1998 G.C. 
+
+He was visionary youth entrepreneur, his  dream spearheading the development of the Siifsiin Free Digital Server, alongside innovative application software and platforms designed to democratize access to digital resources. His goal is to bridge the digital divide and catalyze economic growth through technology.
+
+He started when he learned grade 12 in summer of 2019 E.C. by teaching secondary school students in subject math, history, chemistry, geography students of grade 9 and 10.  After he enjoy Dire Dawa University in 2019 he participate several volunteer advocacy group and establish the Siifsiin Youth Initiative, which he proudly lead. His commitment to fostering inclusive education and economic empowerment rural Youth and community driven. This initiative reflects my dedication to creating opportunities and platforms for youth engagement and development. 
+  He was Junior Economist, holding a Bachelor of Arts in Economics from Dire Dawa University, class of 2015. he participate in several volunteer and youth engagement action and online challenge. He was participate in peace Ambassador Program 2023. He was young talented leadership in 2024 kectil Colleague program. He wasYouth human rights in united nations human rights. He was participate in youth power organization and etc 
